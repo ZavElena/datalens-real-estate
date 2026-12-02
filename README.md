@@ -7,6 +7,9 @@
 
 **[Открыть дашборд →](https://datalens.ru/nyfboksc0oci9-dashbord-dlya-agentstva-nedvizhimosti)**
 
+<img width="1184" height="817" alt="image" src="https://github.com/user-attachments/assets/2258e213-4d30-4581-b460-d433b120525f" />
+
+<img width="1199" height="797" alt="image" src="https://github.com/user-attachments/assets/9cc0656c-30b1-4e0b-b69b-b93109f6ce1d" />
 
 ---
 
